@@ -5,8 +5,11 @@
 # Claude Code local settings
 .claude/settings.local.json
 
-# Runtime artifacts (run별 산출물)
+# Runtime artifacts (run별 산출물) — experience/ 공용 입력은 유지
 _workspace/*/
+!_workspace/experience/
+_workspace/experience/*
+!_workspace/experience/.gitkeep
 
 # OS
 Thumbs.db
