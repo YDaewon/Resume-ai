@@ -1,0 +1,13 @@
+# IDE / Editor
+.idea/
+.obsidian/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Runtime artifacts (run별 산출물)
+_workspace/*/
+
+# OS
+Thumbs.db
+.DS_Store
